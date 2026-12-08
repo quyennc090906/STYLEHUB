@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "StyleHub",
+    "slug": "stylehub-fashion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.stylehub.fashion"
+    },
+    "ios": {
+      "bundleIdentifier": "com.stylehub.fashion"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a5d8528d-293a-40b6-9dfc-52420ea68c3f"
+      }
+    }
+  }
+}
