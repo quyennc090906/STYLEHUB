@@ -1,4 +1,4 @@
-# StyleHub – ứng dụng mua sắm thời trang (SQLite)
+# StyleHub – ứng dụng mua sắm thời trang 
 
 Phiên bản này chỉ gồm ứng dụng mobile React Native + Expo Go. Đã loại bỏ REST API, Backend Node.js và AsyncStorage; dữ liệu được lưu trực tiếp bằng SQLite trên điện thoại.
 
